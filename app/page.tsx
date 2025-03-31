@@ -132,7 +132,7 @@ export default function Home() {
               className="underline text-blue-500"
               target="_blank"
               rel="noopener noreferrer"
-              href="https://www.linkedin.com/in/karl-alexander-meier-mattern-16a3b919a/"
+              href="https://www.linkedin.com/in/karl-alexander-meier-mattern-ca-sa-16a3b919a/"
             >
               Karl-Alexander
             </a>{" "}
